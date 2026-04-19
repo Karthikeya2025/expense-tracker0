@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin-top: 20px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Overview Cards */
+.overview {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+}
+
+.balance {
+    background: #3498db;
+}
+
+.income {
+    background: #2ecc71;
+}
+
+.expense {
+    background: #e74c3c;
+}
+
+/* Chart */
+.chart {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.pie-chart {
+    width: 150px;
+    height: 150px;
+    margin: 20px auto;
+    border-radius: 50%;
+    background: conic-gradient(
+        #2ecc71 0% 60%,
+        #e74c3c 60% 100%
+    );
+}
+
+/* Transactions */
+.transactions {
+    margin-top: 30px;
+}
+
+.transactions ul {
+    list-style: none;
+}
+
+.transactions li {
+    background: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+}
